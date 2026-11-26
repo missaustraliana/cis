@@ -1,0 +1,14 @@
+CIS.xcconfig
+  h_ba36c83595f570 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cf4b80f946080a3e04f206b236fd37d71a02ff05",
+  "prompts": {},
+  "humans": {
+    "h_ba36c83595f570": {
+      "author": "Toby Kohlhagen <tobygkohlhagen@icloud.com>"
+    }
+  }
+}
